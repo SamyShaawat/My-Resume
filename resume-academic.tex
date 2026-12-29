@@ -1,69 +1,80 @@
 \input{preamble}
-\def\orcid{}
+\geometry{a4paper,margin=17mm}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{navy}{HTML}{153953}
+\definecolor{linkblue}{HTML}{005FA6}
+\hypersetup{colorlinks=true,urlcolor=linkblue,pdfauthor={Samy Mostafa Shaawat},
+  pdftitle={Samy Mostafa Shaawat - Academic Resume}}
+\newcommand{\link}[2]{\href{#1}{\underline{#2}}}
+\newcommand{\role}[2]{\textbf{#1}\hfill #2\par}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\setlist[itemize]{leftmargin=14pt,itemsep=2pt,topsep=2pt,parsep=0pt}
 \begin{document}
-\header{Teaching Assistant and Researcher | Computer Science and Engineering}
+\fontsize{11}{14}\selectfont
+{\color{navy}\fontsize{24}{27}\selectfont\bfseries Samy Mostafa Shaawat\par}
+\vspace{3pt}
+{\large Full-Time Teaching Assistant and Master's Student in Computer Science and Engineering\par}
+\vspace{5pt}
+Alexandria, Egypt \enspace|\enspace +20 109 153 9396 \enspace|\enspace
+\link{mailto:samy.shaawat@gmail.com}{samy.shaawat@gmail.com}\\[2pt]
+\link{https://samy.rowad.com/}{samy.rowad.com} \enspace|\enspace
+\link{https://www.linkedin.com/in/samyshaawat/}{linkedin.com/in/samyshaawat} \enspace|\enspace
+\link{https://github.com/SamyShaawat}{GitHub} \enspace|\enspace
+\link{https://orcid.org/0009-0002-2679-6695}{ORCID 0009-0002-2679-6695}
 
-\section{Research Interests}
-Machine Learning, Deep Learning, Large Language Models (LLMs), Natural Language Processing, Cybersecurity (Phishing Detection), Social Network Analysis, Parallel and Distributed Computing.
+\par\vspace{8pt}
+\textbf{Research interests} \quad Computer Vision (CV), Deep Learning (DL), Reinforcement Learning (RL),\\
+Machine Learning (ML), Large Language Models (LLMs), and Vision-Language Models (VLMs).
 
 \section{Education}
-\entry{B.Sc. in Computer Science and Engineering, Faculty of Engineering}{Sep 2019 -- Feb 2024}{Egypt-Japan University of Science and Technology (E-JUST), Alexandria, Egypt}{GPA: 3.02 / 4.00}
-\begin{itemize}
-  \item Graduation Project: URL Phishing Detection Using LLaMA-2 (98.2\% accuracy).
-\end{itemize}
+\textbf{Egypt-Japan University of Science and Technology (E-JUST)}, Alexandria, Egypt\par
+Master's in Computer Science and Engineering (in progress)\hfill Sep 2025 -- Present\par
+B.Sc. in Computer Science and Engineering, GPA 3.02/4.00\hfill Sep 2019 -- Feb 2024\par
 
-\section{Publications}
+\section{Publication}
+\link{https://www.scitepress.org/Papers/2023/122050/122050.pdf}{\textbf{Network Analysis of the Egyptian Reddit Community}}
+\hfill \link{https://github.com/SamyShaawat/Network-Analysis-of-the-Egyptian-Reddit-Community}{Research code}\par
+\textbf{Samy Shaawat}, Adham Hammad, Karim Farhat, Mina Thabet, and Walid Gomaa.\par
+\textit{Proceedings of ICINCO 2023}, vol. 2, pp. 258--269. Rome, Italy.\par
 \begin{itemize}
-  \item A. Hammad, K. Farhat, M. Thabet, \textbf{S. Shaawat}, W. Gomaa, ``Network Analysis of the Egyptian Reddit Community,'' in \textit{Proc. International Conference on Informatics in Control, Automation and Robotics (ICINCO 2023)}, Rome, Italy, Nov 2023. \href{https://tinyurl.com/4fyhhbvy}{[Paper]} \href{https://github.com/SamyShaawat/Network-Analysis-of-the-Egyptian-Reddit-Community}{[Code]}
-\end{itemize}
-
-\section{Teaching Experience}
-\entry{Teaching Assistant}{Alexandria, Egypt}{Department of Computer Science and Engineering, E-JUST}{Apr 2024 -- Present}
-\begin{itemize}
-  \item Deliver tutorials and labs, grade assignments and exams, and hold office hours for undergraduate courses: \textbf{Deep Learning, Parallel and Distributed Computing, Advanced Computer Architecture, Advanced Computer Programming}.
-  \item Design lab sheets and problem sets; guide students in debugging code, understanding algorithms and completing course projects.
+\item Analyzed 23,185 users across 105 Egyptian subreddits with Python and NetworkX. Measured node degree and clustering to identify influential users and tightly connected groups.
 \end{itemize}
 
 \section{Research Experience}
-\entry{Researcher -- Network Analysis of the Egyptian Reddit Community}{Nov 2023}{E-JUST, supervised by Prof. Walid Gomaa}{Published at ICINCO 2023}
+\role{URL Phishing Detection with Llama 2 \enspace\link{https://github.com/SamyShaawat/URL-Phishing-Detection-Using-LLaMA-2}{Project code}}{Feb 2024}
+Senior project, E-JUST
 \begin{itemize}
-  \item Analyzed a social graph of 23,185 users and 105 subreddits using NetworkX and GraphML: degree and centrality measures, clustering coefficients, density, and static and dynamic community detection.
+\item Fine-tuned Llama 2 with Hugging Face Transformers to distinguish phishing URLs from legitimate links, achieving 98.2\% accuracy. Deployed the classifier as a Flask REST API.
 \end{itemize}
-\entry{Graduation Project -- URL Phishing Detection Using LLaMA-2}{Feb 2024}{E-JUST}{\href{https://github.com/SamyShaawat/URL-Phishing-Detection-Using-LLaMA-2}{GitHub}}
+\vspace{3pt}
+\role{Machine Learning Research Intern, Alexandria University}{Jul 2023 -- Sep 2023}
 \begin{itemize}
-  \item Fine-tuned Meta's LLaMA-2 large language model with Hugging Face for URL phishing classification, reaching 98.2\% accuracy; deployed as a Flask REST API for real-time detection.
+\item Applied deep learning to segment nerve structures in ultrasound images for the Kaggle Ultrasound Nerve Segmentation challenge under the supervision of Prof. Marwan Torki.
 \end{itemize}
-\entry{Machine Learning Research Intern}{Alexandria, Egypt}{Supervised by Prof. Marwan Torki}{Jul 2023 -- Sep 2023}
+
+\section{Teaching Experience}
+\role{Full-Time Teaching Assistant, Computer Science and Engineering, E-JUST}{Oct 2025 -- Present}
+Part-Time Teaching Assistant, E-JUST \hfill Apr 2024 -- Sep 2025
 \begin{itemize}
-  \item Completed the Deep Learning Specialization and competed in Kaggle's Ultrasound Nerve Segmentation challenge (medical image segmentation).
+\item Lead labs and tutorials in Deep Learning, Parallel and Distributed Computing, Advanced Computer Architecture, and Advanced Computer Programming.
+\item Design problem sets, review code, and guide students through debugging and course projects.
 \end{itemize}
 
 \section{Industry Experience}
-\entry{Software Engineer (Odoo ERP and Web)}{Alexandria, Egypt}{Rowad for Software Development (Freelance)}{2024 -- Present}
+\role{Odoo Developer, Smart Scientific Solutions}{\textbf{Aug 2025 -- Present}}
 \begin{itemize}
-  \item Build custom Odoo ERP modules in Python and PostgreSQL and full-stack web applications (React, Node.js) for clients.
+\item Build Odoo modules in Python for clinics and hospitals to manage appointments, insurance, payments, and laboratory workflows. Review production code.
+\item Joined the development team after completing an Odoo internship (Mar -- Jul 2025).
 \end{itemize}
-\entry{Software Engineer Intern}{Alexandria, Egypt}{Smart System -- IT Company}{Jul 2022 -- Sep 2022}
+\vspace{3pt}
+\role{Software Engineer, Gamivize}{Oct 2025 -- Aug 2026}
 \begin{itemize}
-  \item Data modeling, ERD design and SQL analytics with IBM Cognos Analytics and IBM Maximo.
-\end{itemize}
-
-\section{Skills}
-\textbf{Programming:} Python, C, C++, JavaScript, SQL, LaTeX\\
-\textbf{ML / AI:} PyTorch, TensorFlow, Keras, Hugging Face Transformers, LLaMA-2, Pandas, NumPy, MLflow, NetworkX, Kaggle\\
-\textbf{Tools:} Git, Linux, Jupyter Notebook, Flask, Docker, PostgreSQL, MongoDB
-
-\section{Certifications and Awards}
-\begin{itemize}
-  \item Deep Learning Specialization -- Coursera (2023) \,|\, Generative AI Track -- DEPI (2024)
-  \item Business Intelligence Analyst Mastery Award and Explorer Award -- IBM Skills Academy (2022)
-  \item Cybersecurity Essentials and Introduction to Cybersecurity -- Cisco Networking Academy (2024)
+\item Built and maintained web features using React, TypeScript, NestJS, Prisma, and PostgreSQL.
 \end{itemize}
 
-\section{Service and Leadership}
-\begin{itemize}
-  \item Contestant, ECPC Egyptian Collegiate Programming Contest, 2021--2022 \,|\, Mentor, IEEE E-JUST Student Branch, 2022
-  \item Lead Event Organizer, TEDx E-JUST, 2022 \,|\, Operations Team Organizer, E-JUST, 2020--2022
-  \item \textbf{Languages:} Arabic (Native), English (Professional Working Proficiency)
-\end{itemize}
+\section{Technical Skills and Languages}
+\textbf{Programming and tools} \quad Python, C++, C, SQL, TypeScript, Git, Linux, Docker, Jupyter, LaTeX\\
+\textbf{Machine learning and data} \quad PyTorch, TensorFlow, Keras, Transformers, NumPy, pandas, NetworkX\\
+\textbf{Languages} \quad Arabic (native), English (TOEFL 80/120)
 \end{document}
